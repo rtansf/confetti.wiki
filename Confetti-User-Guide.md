@@ -1,1 +1,1 @@
-Welcome to the confetti wiki!
+Welcome to the confetti user guide!
