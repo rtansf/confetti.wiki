@@ -15,6 +15,15 @@ The Confetti Schema Language describes the structure and field types of data to 
 7. enum
 8. list
 
+Structure
+---------
+The following diagram shows how data is structured in Confetti. A list may be viewed as a container for a group of fields. Each group of fields may be occur one or more times in the data. 
+
+
+
+
+Mapping of types to visual elements
+-----------------------------------
 * The string, integer and float fields are rendered as standard text input elements.
 * A boolean field is rendered as a dropdown with a choice of 'true' and 'false' values.
 * A date field is rendered as standard text input but presents a date-picker when editing a date value.
