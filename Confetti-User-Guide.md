@@ -2,7 +2,6 @@
 
 This guide will walk you through the Confetti Schema Language (CSL) and the interface to the Confetti JQuery plugin. The CSL will help you understand how Confetti maps the visual elements to the data fields as well as to construct the data in the form that can be rendered intelligently by the Confetti engine.
 
-
 ## The Confetti Schema Language
 
 The Confetti Schema Language describes the structure and field types of data to be rendered in a visual form for editing by the user. At a high level, a Confetti data structure consists of a group of fields. A field has a name, a label, an optional flag and has one of these types:
