@@ -19,7 +19,7 @@ Structure
 ---------
 The following diagram shows how data is structured in Confetti. A list may be viewed as a container for a group of fields. Each group of fields may be occur one or more times in the data. 
 
-
+![](https://github.com/rtansf/confetti/blob/master/structure.png)
 
 
 Mapping of types to visual elements
