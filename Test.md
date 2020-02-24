@@ -51,7 +51,7 @@
 |User|String|The email of user|
 |Timestamp|DateTime|The time of the operation|
 |Token|String|The token of the entity|
-|Type|String|The message type, eg. KYB, Business
+|Type|String|The message type, eg. KYB, Business|
 |Message|String|The message|
 
 ```
