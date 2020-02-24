@@ -18,7 +18,10 @@
 
 
 
-
+|Column|Type|Example
+|---------------|----------
+|Business|Json|{ "name"    : { value":"ACME Company", "kyb_status" : "pass" }}
+               { "address" : { value":"123 Main Street", "kyb_status" : "pass" }} |
 
 
 
