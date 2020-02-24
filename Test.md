@@ -54,4 +54,4 @@
 |Timestamp|DateTime|The time of the operation|
 |Token|String|The token of the entity|
 |Type|String|The message type, eg. KYB, Business|
-|Message|String|The message, eg. Zip changed from 22222 to 33333|
+|Message|String|The message, eg. Zip changed from "22222" to "33333"|
