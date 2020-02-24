@@ -47,7 +47,7 @@
 }
 
 |Column|Type|Comment|
-|---------------|-------|
+|------|---------|-------|
 |User|String|The email of user|
 |Timestamp|DateTime|The time of the operation|
 |Token|String|The token of the entity|
