@@ -5,7 +5,7 @@
 |BeneficialOwnerLastName|String|
 |BeneficialOwnerTitle|String|
 |BeneficialOwnerHomeAddress|String|
-|BeneficialOwnerCityString|
+|BeneficialOwnerCity|String|
 |BeneficialOwnerState|String|
 |BeneficialOwnerZip|String|
 |BeneficialOwnerPhone|String|
