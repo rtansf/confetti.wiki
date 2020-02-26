@@ -68,7 +68,7 @@
    "reference_id" : <string>,
    "results" : [
         {
-            "component" : <one of BUSINESS, PROPRIETOR, BENEFICIAL_OWNER_1, ... BENEFICIAL_OWNER4>,
+            "component" : <one of BUSINESS,PROPRIETOR,BENEFICIALOWNER_1, ... BENEFICIALOWNER4>,
             "result" : {
                  "status" : <one of SUCCESS, FAILURE, PENDING>
                  "codes" : [<string>,...]
