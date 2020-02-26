@@ -70,7 +70,7 @@
         {
             "component" : <one of BUSINESS,PROPRIETOR,B_OWNER_1, ... B_OWNER4>,
             "result" : {
-                 "status" : <one of SUCCESS, FAILURE, PENDING>
+                 "status" : <one of SUCCESS, FAILURE, PENDING>,
                  "codes" : [<string>,...]
             }
         }, ...
