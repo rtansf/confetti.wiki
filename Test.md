@@ -54,4 +54,26 @@
 |Timestamp|DateTime|The time of the operation|
 |Token|String|The token of the entity|
 |Type|String|The message type, eg. KYB, Business|
-|Message|String|The message, eg. Zip changed from "22222" to "33333"|
+|MessageTitle|String|e.g. Zip Updated|
+|Message|String|e.g. Changed from "22222" to "33333"|
+|Note|String|e.g. Result of an earlier typo|
+
+
+```
+{
+   "created_time" : <timestamp string>,
+   "last_modified_time" : <timestamp string>,
+   "token" : <string>,
+   "business_token" : <string>,
+   "reference_id" : <string>,
+   "results" : [
+        {
+            "component" : <one of BUSINESS, PROPRIETOR, BENEFICIAL_OWNER_1, ... BENEFICIAL_OWNER4>,
+            "result" : {
+                 "status" : <one of SUCCESS, FAILURE, PENDING>
+                 "codes" : [<string>,...]
+            }
+        }, ...
+    ]
+}
+```
