@@ -81,7 +81,7 @@
 **business_identity_check**
 
 |Column|Type|Description|
-|------|----|_----------|
+|------|----|-----------|
 |id|Long|System-generated sequence|
 |cardholder_token|String|Cardholde token|
 |check_type|String|One of 'business', 'proprietor_officer', 'beneficial_owner_<1..4>|
@@ -99,5 +99,13 @@ Example of a table with rows for the business and beneficial owner components ar
 |4 | xyz123456      |business  |state     |CA         | pass       |
 |5 | xyz123456      |business  |zip       |94123      | pass       |
 |6 | xyz123456      |business  |ein       |x394s      | fail       |
-|7 | xyz123456      |beneficial_owner_1|name       |Richard Connors| pass|
+|7 | xyz123456      |business  |ofac      |no      | pass      |
+|8 | xyz123456      |beneficial_owner_1|name    |Richard Connors| pass|
+|9 | xyz123456      |beneficial_owner_1|address |235 Main St| pass|
+|10 | xyz123456      |beneficial_owner_1|city    |Oakland| pass|
+|11 | xyz123456      |beneficial_owner_1|state   |CA| pass|
+|12 | xyz123456      |beneficial_owner_1|zip     |94123| pass|
+|13 | xyz123456      |beneficial_owner_1|ssn     |xxxxx| conditional|
+|14 | xyz123456      |beneficial_owner_1|dob     |2000-01-23| pass|
+|15 | xyz123456      |beneficial_owner_1|ofac    |yes| fail|
 
