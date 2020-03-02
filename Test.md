@@ -88,7 +88,7 @@
 |cardholderToken|String|Cardholde token|
 |checkType|String|One of 'business', 'proprietor_officer', 'beneficial_owner_<1..4>|
 |checkName|String|e.g. 'business', 'address', 'ein'|
-|checkValue|String|The value associated with check_name|
+|checkValue|String|The value associated with checkName|
 |checkStatus|String|One of 'pass', 'fail' or 'conditional'|
 |createdTime|Timestamp|Timestamp of row insertion|
 |lastModifiedTime|Timestamp|Timestamp of row update|
