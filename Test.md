@@ -103,8 +103,8 @@ Example of a table with rows for the business and beneficial owner components ar
 |5 | xyz123456|business  |zip       |94123      | pass |2020-03-02 11:00:00|null|
 |6 | xyz123456|business  |ein       |x394s      | fail |2020-03-02 11:00:00|null|
 |7 | xyz123456|business  |ofac      |no      | pass      |2020-03-02 11:00:00|null|
-|8 | xyz123456|beneficial_owner_1|name    |Richard Connors| pass|2020-03-02 11:00:00|null|
-|9 | xyz123456|beneficial_owner_1|address |235 Main St| pass|2020-03-02 11:00:00|null|
+|8 | xyz123456|beneficial_owner_1|name    |R Connors| pass|2020-03-02 11:00:00|null|
+|9 | xyz123456|beneficial_owner_1|address |235 Main | pass|2020-03-02 11:00:00|null|
 |10 | xyz123456|beneficial_owner_1|city    |Oakland| pass|2020-03-02 11:00:00|null|
 |11 | xyz123456|beneficial_owner_1|state   |CA| pass|2020-03-02 11:00:00|null|
 |12 | xyz123456|beneficial_owner_1|zip     |94123| pass|2020-03-02 11:00:00|null|
