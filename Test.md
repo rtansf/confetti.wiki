@@ -94,11 +94,6 @@
 |lastModifiedTime|Timestamp|Timestamp of row update|
 
 Example of a table with rows for the business and beneficial owner components are shown below:
-<style>
-table {
-    width:100%;
-}
-</style>
 |id|cardholderToken|checkType|checkName|checkValue|checkStatus|createdTime|lastModifiedTime|
 |--|---------------|---------|---------|----------|-----------|----------|----------------|
 |1 | xyz123456|business  |name      |Acme Co    | pass |2020-03-02 11:00:00|null|
