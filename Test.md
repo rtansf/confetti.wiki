@@ -78,8 +78,26 @@
 }
 ```
 
+**business_identity_check**
+
 |Column|Type|Description|
-|---------------|----------|----------|
+|------|----|_----------|
 |id|Long|System-generated sequence|
 |cardholder_token|String|Cardholde token|
 |check_type|String|One of 'business', 'proprietor_officer', 'beneficial_owner_<1..4>|
+|check_name|String|e.g. 'business', 'address', 'ein'|
+|check_value|String|The value associated with check_name|
+|check_status|String|One of 'pass', 'fail' or 'conditional'|
+
+Example of a table with rows for the business and beneficial owner components are shown below:
+
+|id|cardholder_token|check_type|check_name|check_value|check_status|
+|--|----------------|----------|----------|-----------|------------|
+|1 | xyz123456      |business  |name      |Acme Co    | pass       |
+|2 | xyz123456      |business  |address   |123 Main St| pass       |
+|3 | xyz123456      |business  |city      |Oakland    | pass       |
+|4 | xyz123456      |business  |state     |CA         | pass       |
+|5 | xyz123456      |business  |zip       |94123      | pass       |
+|6 | xyz123456      |business  |ein       |x394s      | fail       |
+|7 | xyz123456      |beneficial_owner_1|name       |Richard Connors| pass|
+
