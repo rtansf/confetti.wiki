@@ -1,5 +1,5 @@
 |Column|Type
-|---------------|----------
+|---------------|----------|
 |BeneficialOwnerFirstName|String|
 |BeneficialOwnerMiddleName|String|
 |BeneficialOwnerLastName|String|
@@ -77,3 +77,9 @@
     ]
 }
 ```
+
+|Column|Type|Description|
+|---------------|----------|----------|
+|id|Long|System-generated sequence|
+|cardholder_token|String|Cardholde token|
+|check_type|String|One of 'business', 'proprietor_officer', 'beneficial_owner_<1..4>|
