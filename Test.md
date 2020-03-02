@@ -1,3 +1,8 @@
+<style>
+table {
+    width:100%;
+}
+</style>
 |Column|Type
 |---------------|----------|
 |BeneficialOwnerFirstName|String|
@@ -95,9 +100,9 @@ Example of a table with rows for the business and beneficial owner components ar
 
 |id|cardholderToken|checkType|checkName|checkValue|checkStatus|createdTime|lastModifiedTime|
 |--|---------------|---------|---------|----------|-----------|----------|----------------|
-|1 | xyz123456      |business  |name      |Acme Co    | pass |2020-03-02 11:00:00|null|
-|2 | xyz123456      |business  |address   |123 Main St| pass |2020-03-02 11:00:00|null|
-|3 | xyz123456      |business  |city      |Oakland    | pass |2020-03-02 11:00:00|null|
+|1 | xyz123456|business  |name      |Acme Co    | pass |2020-03-02 11:00:00|null|
+|2 | xyz123456|business  |address   |123 Main St| pass |2020-03-02 11:00:00|null|
+|3 | xyz123456|business  |city      |Oakland    | pass |2020-03-02 11:00:00|null|
 |4 | xyz123456      |business  |state     |CA         | pass |2020-03-02 11:00:00|null|
 |5 | xyz123456      |business  |zip       |94123      | pass |2020-03-02 11:00:00|null|
 |6 | xyz123456      |business  |ein       |x394s      | fail |2020-03-02 11:00:00|null|
