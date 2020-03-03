@@ -91,7 +91,7 @@
 |Column|Type|Description|
 |------|----|-----------|
 |id|Long|System-generated sequence|
-|cardholderToken|String|Cardholde token|
+|cardholderToken|String|Cardholder token|
 |checkType|String|One of 'business', 'proprietor_officer', 'beneficial_owner_<1..4>|
 |checkName|String|e.g. 'business', 'address', 'ein'|
 |checkValue|String|The value associated with checkName|
