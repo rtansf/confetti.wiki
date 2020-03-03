@@ -22,7 +22,7 @@
 "cardholder_token" : "xxxxxxx",
 "attester_name" : "xxxxxx",
 "attester_title" : "xxxxxxx", 
-"attestation_date" : "xxxxxxxx",
+"attestation_date" : "2020-03-02 12:03:22",
 "business" : {
    "name"    : { "value" : "ACME Company", status" : "pass" },
    "address" : { "value" : "123 Main Street", "status" : "pass" }, 
