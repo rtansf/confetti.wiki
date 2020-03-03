@@ -19,6 +19,11 @@
 |AttesterDateAndTime|Timestamp|
 
 ```
+{
+"cardholder_token" : "xxxxxxx",
+"attester_name" : "xxxxxx",
+"attester_title" : "xxxxxxx", 
+"attestation_date" : "xxxxxxxx",
 "business" : {
    "name"    : { "value" : "ACME Company", status" : "pass" },
    "address" : { "value" : "123 Main Street", "status" : "pass" }, 
@@ -47,7 +52,7 @@
    "ssn"     : { "value" : "128372040", "status" : "pass" },
    "dob"     : { "value" : "1979-09-23", "status" : "pass" }
 }
-
+}
 ```
 
 |Column|Type|Comment|
