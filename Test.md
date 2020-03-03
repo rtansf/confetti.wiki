@@ -29,7 +29,8 @@
    "city"    : { "value" : "Oakland", "status" : "pass" },
    "state"   : { "value" : "CA", "status" : "pass" }, 
    "zip"     : { "value" : "94123", "status" : "conditional" },
-   "ein"     : { "value" : "x394s", "status" : "fail" }
+   "ein"     : { "value" : "x394s", "status" : "fail" },
+   "ofac"    : { "value" : "yes", "status" : "fail" }
 }
 
 "proprietor_officer" : {
@@ -39,7 +40,8 @@
    "state"   : { "value" : "CA", "status" : "pass" }, 
    "zip"     : { "value" : "94123", "status" : "pass" },
    "ssn"     : { "value" : "928394040", "status" : "fail" },
-   "dob"     : { "value" : "1976-02-12", "status" : "pass" }
+   "dob"     : { "value" : "1976-02-12", "status" : "pass" },
+   "ofac"    : { "value" : "yes", "status" : "fail" }
 }
 
 "beneficial_owner_<n>" : {
@@ -49,7 +51,8 @@
    "state"   : { "value" : "CA", "status" : "pass" }, 
    "zip"     : { "value" : "94123", "status" : "pass" },
    "ssn"     : { "value" : "128372040", "status" : "pass" },
-   "dob"     : { "value" : "1979-09-23", "status" : "pass" }
+   "dob"     : { "value" : "1979-09-23", "status" : "pass" },
+   "ofac"    : { "value" : "yes", "status" : "fail" }
 }
 ```
 
