@@ -42,7 +42,7 @@
    "dob"     : { "value" : "1976-02-12", "status" : "pass" }
 }
 
-"beneficial_owner" : {
+"beneficial_owner_<n>" : {
    "name"    : { "value" : "Richard Connors", status" : "pass" },
    "address" : { "value" : "384 Main Street", "status" : "pass" }, 
    "city"    : { "value" : "Oakland", "status" : "pass" },
