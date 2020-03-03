@@ -19,7 +19,6 @@
 |AttesterDateAndTime|Timestamp|
 
 ```
-{
 "cardholder_token" : "xxxxxxx",
 "attester_name" : "xxxxxx",
 "attester_title" : "xxxxxxx", 
@@ -51,7 +50,6 @@
    "zip"     : { "value" : "94123", "status" : "pass" },
    "ssn"     : { "value" : "128372040", "status" : "pass" },
    "dob"     : { "value" : "1979-09-23", "status" : "pass" }
-}
 }
 ```
 
