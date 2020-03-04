@@ -76,8 +76,8 @@
             "component" : <one of BUSINESS,PROPRIETOR,B_OWNER_1, ... B_OWNER4>,
             "reference_id" : <string>,
             "result" : {
-                 "status" : <one of SUCCESS, FAILURE, PENDING>,  // maps to Alloy outcome
-                 "codes" : [<string>,...] // maps to Alloy outcome reasons
+                 "status" : <one of SUCCESS, FAILURE, PENDING>,  // Alloy outcome
+                 "codes" : [<string>,...] // Alloy outcome reasons
             }
         }, ...
     ]
