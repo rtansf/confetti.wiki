@@ -69,8 +69,6 @@
 
 ```
 {
-   "created_time" : <timestamp string>,
-   "last_modified_time" : <timestamp string>,
    "token" : <string>,
    "business_token" : <string>,
    "results" : [
