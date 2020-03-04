@@ -73,13 +73,13 @@
    "last_modified_time" : <timestamp string>,
    "token" : <string>,
    "business_token" : <string>,
-   "reference_id" : <string>,
    "results" : [
         {
             "component" : <one of BUSINESS,PROPRIETOR,B_OWNER_1, ... B_OWNER4>,
+            "reference_id" : <string>,
             "result" : {
-                 "status" : <one of SUCCESS, FAILURE, PENDING>,
-                 "codes" : [<string>,...]
+                 "status" : <one of SUCCESS, FAILURE, PENDING>,  // maps to Alloy outcome
+                 "codes" : [<string>,...] // maps to Alloy outcome reasons
             }
         }, ...
     ]
